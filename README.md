@@ -31,7 +31,7 @@ That's it. The skill will auto-load the key on use.
 
 ## API Platform
 
-All skills use the production API Platform gateway with Bearer authentication:
+Pixmind cloud skills use the production API Platform gateway with Bearer authentication:
 
 | Purpose | Endpoint |
 | --- | --- |
@@ -120,7 +120,7 @@ node skills/pixmind-image-compress/compress.js --file photo.png --preset web
 
 ### pixmind-video-to-prompt — Video Storyboard Extraction
 
-Extract ordered storyboard prompts from one remote or local video. Videos can be up to 10 minutes and cost 100 credits per started minute.
+Extract ordered storyboard prompts from one remote or local video. Videos can be up to 10 minutes and are billed per started 30 seconds at the current Lite rate.
 
 ```bash
 node skills/pixmind-video-to-prompt/scripts/video-to-prompt.js --url https://example.com/video.mp4 --yes --poll
@@ -136,6 +136,44 @@ node skills/pixmind-wechat-creator/scripts/wechat-creator.js --topic "用 AI 提
 node skills/pixmind-wechat-creator/scripts/wechat-creator.js --project-id content_xxx --yes
 node skills/pixmind-wechat-creator/scripts/wechat-creator.js --project-id content_xxx --with-images --yes
 ```
+
+## Video toolkit
+
+Install a single folder with `clawhub install <skill>`. Local media operations use Python 3.10+, FFmpeg and ffprobe. Optional tools include yt-dlp (downloads and platform captions), faster-whisper (offline speech recognition), rembg[cpu] (foreground masks) and Real-ESRGAN (AI upscaling). Cloud analysis, editing and remakes use Node 22+, PIXMIND_API_KEY and an explicit paid submission. Ad writing and summaries use the host agent.
+
+| Skill | Purpose |
+| --- | --- |
+| `pixmind-video-background-remover` | Isolate the foreground and export transparent video or a solid backdrop. |
+| `pixmind-video` | Generate demos, short clips and ads from text or reference images. |
+| `pixmind-ai-video-editor` | Edit a subject, setting or style in an existing video with a prompt. |
+| `pixmind-video-remake` | Create a new clip guided by a reference video's motion and composition. |
+| `pixmind-advanced-video-remake` | Plan continuity and render a new video shot by shot. |
+| `pixmind-video-editor` | Trim, crop, change speed, mute or join clips locally. |
+| `pixmind-video-splitter` | Detect scene changes and split at cuts or selected timestamps. |
+| `pixmind-video-enhancer` | Reduce noise, sharpen edges and adjust contrast. |
+| `pixmind-video-upscaler` | Upscale video with Real-ESRGAN or conventional resampling. |
+| `pixmind-video-to-gif` | Turn a selected clip into a palette-optimized looping GIF. |
+| `pixmind-video-downloader` | Save one authorized video with its audio from a direct or supported page URL. |
+| `pixmind-remove-video-subtitle` | Drop subtitle tracks or repair a fixed overlay region in your footage. |
+| `pixmind-video-to-prompt` | Extract a storyboard, scene details and generation prompts. |
+| `pixmind-drama-storyboard` | Map dramatic beats, blocking, dialogue and transitions to shots. |
+| `pixmind-video-to-script` | Write a timed shooting script with visuals, dialogue and sound cues. |
+| `pixmind-video-analyzer` | Analyze content, cinematography and editing rhythm with timecodes. |
+| `pixmind-ugc-ad-analyzer` | Audit the hook, product demonstration, credibility and call to action. |
+| `pixmind-facebook-ad-analyzer` | Review feed framing, muted viewing and the conversion path. |
+| `pixmind-tiktok-ad-analyzer` | Evaluate opening seconds, pacing and vertical ad creative. |
+| `pixmind-ugc-ad-examples` | Draft original, filmable creator ad examples for a product and audience. |
+| `pixmind-video-to-text` | Extract captions or transcribe speech locally to a text file. |
+| `pixmind-video-to-srt` | Export timed SRT subtitles from a caption track or local speech recognition. |
+| `pixmind-video-summary` | Summarize a local video from timed captions or speech. |
+| `pixmind-youtube-transcript` | Extract timed YouTube captions in the selected language. |
+| `pixmind-youtube-summary` | Summarize a YouTube video by chapter with timestamp links. |
+| `pixmind-tiktok-transcript` | Retrieve captions and timestamps from a TikTok share link. |
+| `pixmind-tiktok-summary` | Identify the hook, main message and closing beat from TikTok captions. |
+
+Edit shared helpers in `scripts/video/`, then run `node scripts/sync-video-scripts.mjs` to prepare standalone packages. Verify with `node scripts/sync-video-scripts.mjs --check` and `node --test scripts/video-skills.test.mjs`.
+
+With the ClawHub CLI on PATH, preview this release using `./scripts/publish-video-skills.ps1`. The optional `-Publish` switch publishes to the existing Pixmind account. The script skips released versions, stops on conflicts, and leaves the already published pixmind-video package unchanged.
 
 ## License
 

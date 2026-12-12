@@ -50,26 +50,26 @@ Base URL: `https://aihub-admin.aimix.pro`. Send `Authorization: Bearer $PIXMIND_
 
 ### pixmind-image — AI Image Generation
 
-Text-to-image and image-to-image generation.
+Text-to-image and image-to-image generation. Both media CLIs preview settings locally by default. Add `--yes` after approval to submit. Use `--models` alone for the current catalog.
 
 | Parameter        | Default        | Description                         |
 | ---------------- | -------------- | ----------------------------------- |
 | `--prompt`       | required       | Image description                   |
-| `--model`        | `seedream-4.0` | Model name                          |
+| `--model`        | `gpt-image-2` | Model name                          |
 | `--aspect-ratio` | `1:1`          | `1:1`, `16:9`, `9:16`, `4:3`, `3:4` |
 | `--count`        | `1`            | Number of images (1-4)              |
 | `--enhance`      | off            | AI-enhance the prompt               |
 | `--type`         | `text2img`     | `text2img` or `img2img`             |
 | `--image`        | —              | Reference image URL (for img2img)   |
 
-**Available models:** `seedream-4.0`, `imagen-4-standard`, `imagen-4-ultra`, `imagen-4-fast`, `gemini-2.5-flash`, `gemini-3-pro-image`, `seedream-3.0-t2i`, `seededit-3.0-i2i`
+Pass `--quality` and `--resolution` for supported models. A reference URL selects image-to-image mode automatically.
 
 ```bash
 # Text to image
 node scripts/image-generate.js --prompt "a cute cat"
 
 # High quality with specific model
-node scripts/image-generate.js --prompt "oil painting of sunset" --model imagen-4-ultra --aspect-ratio 16:9 --count 2
+node scripts/image-generate.js --prompt "oil painting of sunset" --model gpt-image-2 --quality high --aspect-ratio 16:9 --count 2
 
 # Image to image
 node scripts/image-generate.js --prompt "make it snowy" --type img2img --image https://example.com/photo.jpg
@@ -82,16 +82,18 @@ Text-to-video and image-to-video generation.
 | Parameter        | Default      | Description                         |
 | ---------------- | ------------ | ----------------------------------- |
 | `--prompt`       | required     | Video description                   |
-| `--model`        | —            | Model name                          |
-| `--duration`     | —            | Duration in seconds                 |
+| `--model`        | `seedance-2.0-pro` | Model name                          |
+| `--duration`     | 5 seconds    | Duration in seconds                 |
 | `--aspect-ratio` | —            | `16:9`, `9:16`, `1:1`               |
-| `--resolution`   | —            | `1080p`, `720p`                     |
+| `--resolution`   | 1080p for the default model | `1080p`, `720p`                     |
 | `--type`         | `text2video` | `text2video` or `img2video`         |
 | `--image`        | —            | Reference image URL (for img2video) |
 
 ```bash
 # Text to video
 node scripts/video-generate.js --prompt "ocean waves crashing on rocks" --duration 5 --aspect-ratio 16:9
+# After approval
+node scripts/video-generate.js --prompt "ocean waves crashing on rocks" --duration 5 --aspect-ratio 16:9 --yes
 
 # Image to video
 node scripts/video-generate.js --prompt "camera slowly zooms in" --type img2video --image https://example.com/photo.jpg
@@ -99,7 +101,7 @@ node scripts/video-generate.js --prompt "camera slowly zooms in" --type img2vide
 
 ### Check Task Status
 
-Both skills return a `taskId`. Poll until complete:
+An approved submission with `--yes` returns a `taskId`. Poll until complete:
 
 ```bash
 node scripts/task-status.js --task-id 19399 --poll
@@ -135,7 +137,10 @@ Create an idempotent article project, generate and review the article, format it
 node skills/pixmind-wechat-creator/scripts/wechat-creator.js --topic "用 AI 提升公众号内容生产效率" --with-images --yes
 node skills/pixmind-wechat-creator/scripts/wechat-creator.js --project-id content_xxx --yes
 node skills/pixmind-wechat-creator/scripts/wechat-creator.js --project-id content_xxx --with-images --yes
+node skills/pixmind-wechat-creator/scripts/wechat-creator.js --project-id content_xxx --render-only --theme ink --layout airy
 ```
+
+Run the isolated CLI regression suite with `node --test scripts/core-skills.test.mjs`.
 
 ## Video toolkit
 

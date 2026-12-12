@@ -1,6 +1,6 @@
 ---
 name: pixmind-ugc-ad-examples
-description: "UGC 广告范例。按产品和受众生成可拍摄的原创广告范例。 Draft original, filmable creator ad examples for a product and audience."
+description: "Create original UGC ad examples with timed dialogue, camera actions, product demonstrations and calls to action."
 ---
 
 # Pixmind UGC Ad Examples

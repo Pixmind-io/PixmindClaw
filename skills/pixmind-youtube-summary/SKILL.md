@@ -1,6 +1,6 @@
 ---
 name: pixmind-youtube-summary
-description: "YouTube 视频总结。按章节归纳 YouTube 内容并附原片时间链接。 Summarize a YouTube video by chapter with timestamp links."
+description: "Summarize YouTube videos by chapter with key points and timestamp links back to the original video."
 metadata: {"openclaw":{"requires":{"bins":["python","ffmpeg","yt-dlp"]}}}
 ---
 

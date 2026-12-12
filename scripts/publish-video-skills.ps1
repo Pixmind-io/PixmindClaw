@@ -15,7 +15,6 @@ $release = @(
     'pixmind-video-to-gif'
     'pixmind-video-downloader'
     'pixmind-remove-video-subtitle'
-    'pixmind-video-to-prompt'
     'pixmind-drama-storyboard'
     'pixmind-video-to-script'
     'pixmind-video-analyzer'
@@ -44,12 +43,8 @@ try {
         $title = Get-Content -LiteralPath "$path/SKILL.md" -Encoding UTF8 |
             Where-Object { $_.StartsWith('# ') } | Select-Object -First 1
         if (-not $title) { throw "No display name for $slug" }
-        $version = '1.0.0'
-        $notes = 'First standalone release of ' + $title.Substring(2) + '.'
-        if ($slug -eq 'pixmind-video-to-prompt') {
-            $version = '1.0.2'
-            $notes = 'Clarify Lite billing units and the confirmation step.'
-        }
+        $version = '1.0.1'
+        $notes = 'Use an English public description for the ClawHub listing.'
         $params = @('publish', $path, '--slug', $slug, '--name', $title.Substring(2),
                     '--version', $version, '--changelog', $notes, '--json')
         $result = & $ClawHub @params --dry-run
@@ -60,7 +55,7 @@ try {
             Write-Output "$slug $version already exists, skipping"
             continue
         }
-        if ($preview.latestVersion -and !($slug -eq 'pixmind-video-to-prompt' -and $preview.latestVersion -eq '1.0.1')) {
+        if ($preview.latestVersion -and $preview.latestVersion -ne '1.0.0') {
             throw "Unexpected registry version for $slug"
         }
         Write-Output "$slug $version $($preview.status) $($preview.fileCount) files"

@@ -13,6 +13,10 @@ test('independent skill directories', async () => {
   for (const name of names) {
     const doc = await readFile('skills/'+name+'/SKILL.md','utf8')
     assert.ok(doc.includes('name: '+name))
+    if (!['pixmind-image','pixmind-wechat-creator','pixmind-image-compress'].includes(name)) {
+      const summary = doc.split('\n').find(line => line.startsWith('description:'))
+      assert.ok(summary && !/\p{Script=Han}/u.test(summary), name)
+    }
     for (const [,file] of doc.matchAll(/\{baseDir\}\/scripts\/([\w.-]+)/g)) {
       assert.ok((await readFile('skills/'+name+'/scripts/'+file)).length)
     }

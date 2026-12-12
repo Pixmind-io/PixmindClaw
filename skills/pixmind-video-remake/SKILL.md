@@ -1,6 +1,6 @@
 ---
 name: pixmind-video-remake
-description: "AI 视频复刻。参考原片的运动和构图，生成新的短片。 Create a new clip guided by a reference video's motion and composition."
+description: "Generate a new video from a reference clip, matching its motion and composition with an optional product image."
 metadata: {"openclaw":{"requires":{"bins":["node"],"env":["PIXMIND_API_KEY"]},"primaryEnv":"PIXMIND_API_KEY"}}
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: pixmind-video-to-gif
-description: "视频转 GIF。选取片段，调节宽度和帧率，导出循环动图。 Turn a selected clip into a palette-optimized looping GIF."
+description: "Convert a video segment into a looping GIF with custom timing, width, frame rate and an optimized color palette."
 metadata: {"openclaw":{"requires":{"bins":["python","ffmpeg","ffprobe"]}}}
 ---
 

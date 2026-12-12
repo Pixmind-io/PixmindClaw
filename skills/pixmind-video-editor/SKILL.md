@@ -1,6 +1,6 @@
 ---
 name: pixmind-video-editor
-description: "视频编辑器。裁剪时段与画幅、调速、静音或拼接视频。 Trim, crop, change speed, mute or join clips locally."
+description: "Trim, crop, mute, retime and join local video clips with FFmpeg. Keep the original files intact."
 metadata: {"openclaw":{"requires":{"bins":["python","ffmpeg","ffprobe"]}}}
 ---
 

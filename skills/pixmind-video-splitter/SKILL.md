@@ -1,6 +1,6 @@
 ---
 name: pixmind-video-splitter
-description: "AI 视频分割。检测场景切换，按镜头或指定时间点分割视频。 Detect scene changes and split at cuts or selected timestamps."
+description: "Detect scene changes, review proposed cuts and split a video into numbered clips by scene or timestamp."
 metadata: {"openclaw":{"requires":{"bins":["python","ffmpeg","ffprobe"]}}}
 ---
 

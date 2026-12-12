@@ -1,6 +1,6 @@
 ---
 name: pixmind-tiktok-summary
-description: "TikTok 视频总结。从 TikTok 字幕提炼开场、核心信息与结尾。 Identify the hook, main message and closing beat from TikTok captions."
+description: "Summarize a TikTok video's hook, main message and ending with timestamps from captions or speech."
 metadata: {"openclaw":{"requires":{"bins":["python","ffmpeg","yt-dlp"]}}}
 ---
 

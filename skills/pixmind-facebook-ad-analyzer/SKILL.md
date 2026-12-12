@@ -1,6 +1,6 @@
 ---
 name: pixmind-facebook-ad-analyzer
-description: "Facebook 广告分析器。评估信息流首屏、静音可读性和转化路径。 Review feed framing, muted viewing and the conversion path."
+description: "Review Facebook video ads for feed framing, muted viewing, offer clarity and conversion friction."
 metadata: {"openclaw":{"requires":{"bins":["node"],"env":["PIXMIND_API_KEY"]},"primaryEnv":"PIXMIND_API_KEY"}}
 ---
 

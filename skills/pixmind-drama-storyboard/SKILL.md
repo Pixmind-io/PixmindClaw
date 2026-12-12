@@ -1,6 +1,6 @@
 ---
 name: pixmind-drama-storyboard
-description: "短剧分镜拆解。标注剧情节拍、人物走位、对白和转场。 Map dramatic beats, blocking, dialogue and transitions to shots."
+description: "Turn a short drama into a timed storyboard with shot sizes, character movement, dialogue, reactions and transitions."
 metadata: {"openclaw":{"requires":{"bins":["node"],"env":["PIXMIND_API_KEY"]},"primaryEnv":"PIXMIND_API_KEY"}}
 ---
 

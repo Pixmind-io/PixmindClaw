@@ -1,6 +1,6 @@
 ---
 name: pixmind-video-analyzer
-description: "AI 视频分析器。按时间码分析内容、镜头语言和剪辑节奏。 Analyze content, cinematography and editing rhythm with timecodes."
+description: "Analyze a video's story, camera work, sound and editing rhythm with timestamped observations and practical edit suggestions."
 metadata: {"openclaw":{"requires":{"bins":["node"],"env":["PIXMIND_API_KEY"]},"primaryEnv":"PIXMIND_API_KEY"}}
 ---
 

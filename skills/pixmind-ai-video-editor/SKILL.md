@@ -1,6 +1,6 @@
 ---
 name: pixmind-ai-video-editor
-description: "AI 视频编辑。用自然语言修改已有视频的主体、环境或风格。 Edit a subject, setting or style in an existing video with a prompt."
+description: "Edit an existing video with a text prompt in Pixmind. Change subjects, scenery or visual style while keeping the original timing."
 metadata: {"openclaw":{"requires":{"bins":["node"],"env":["PIXMIND_API_KEY"]},"primaryEnv":"PIXMIND_API_KEY"}}
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: pixmind-video-enhancer
-description: "视频增强。降噪、锐化并调整画面对比度。 Reduce noise, sharpen edges and adjust contrast."
+description: "Reduce video noise, sharpen edges and improve contrast locally while keeping the original resolution."
 metadata: {"openclaw":{"requires":{"bins":["python","ffmpeg","ffprobe"]}}}
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: pixmind-youtube-transcript
-description: "YouTube 字幕提取。提取指定语言的 YouTube 字幕与时间码。 Extract timed YouTube captions in the selected language."
+description: "Extract YouTube captions in a selected language and save a timed subtitle file or readable transcript."
 metadata: {"openclaw":{"requires":{"bins":["python","ffmpeg","yt-dlp"]}}}
 ---
 

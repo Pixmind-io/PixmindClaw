@@ -1,6 +1,6 @@
 ---
 name: pixmind-advanced-video-remake
-description: "高级视频复刻。拆解镜头，规划角色和产品的一致性，逐镜生成。 Plan continuity and render a new video shot by shot."
+description: "Break a reference video into shots, plan visual continuity and render a new sequence with consistent subjects and styling."
 metadata: {"openclaw":{"requires":{"bins":["node"],"env":["PIXMIND_API_KEY"]},"primaryEnv":"PIXMIND_API_KEY"}}
 ---
 

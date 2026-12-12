@@ -1,6 +1,6 @@
 ---
 name: pixmind-remove-video-subtitle
-description: "字幕/水印去除。移除软字幕轨或修补画面中的固定标记。 Drop subtitle tracks or repair a fixed overlay region in your footage."
+description: "Remove subtitle tracks or repair a fixed watermark or caption area in your own footage with FFmpeg."
 metadata: {"openclaw":{"requires":{"bins":["python","ffmpeg","ffprobe"]}}}
 ---
 

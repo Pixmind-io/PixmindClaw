@@ -1,6 +1,6 @@
 ---
 name: pixmind-video-to-srt
-description: "视频转 SRT。用已有字幕或语音识别生成带时间码的 SRT 文件。 Export timed SRT subtitles from a caption track or local speech recognition."
+description: "Export timed SRT subtitles from a video using an embedded subtitle track or local speech recognition."
 metadata: {"openclaw":{"requires":{"bins":["python","ffmpeg"]}}}
 ---
 

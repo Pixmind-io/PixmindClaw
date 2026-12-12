@@ -1,6 +1,6 @@
 ---
 name: pixmind-video-to-text
-description: "视频转文字。提取字幕或本地识别语音，输出逐字稿。 Extract captions or transcribe speech locally to a text file."
+description: "Turn a local video into a plain-text transcript using embedded captions or offline speech recognition."
 metadata: {"openclaw":{"requires":{"bins":["python","ffmpeg"]}}}
 ---
 

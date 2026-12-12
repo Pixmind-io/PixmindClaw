@@ -1,6 +1,6 @@
 ---
 name: pixmind-video-background-remover
-description: "视频去背景。提取前景，导出透明视频或替换纯色背景。 Isolate the foreground and export transparent video or a solid backdrop."
+description: "Remove video backgrounds with AI foreground masks or chroma keying and export a transparent MOV with audio."
 metadata: {"openclaw":{"requires":{"bins":["python","ffmpeg","ffprobe"]}}}
 ---
 

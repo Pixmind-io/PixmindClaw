@@ -1,6 +1,6 @@
 ---
 name: pixmind-tiktok-ad-analyzer
-description: "TikTok 广告分析器。分析前三秒、节奏变化和竖屏广告创意。 Evaluate opening seconds, pacing and vertical ad creative."
+description: "Analyze the first three seconds, pacing, sound and visual hooks of TikTok ads and propose a timed recut."
 metadata: {"openclaw":{"requires":{"bins":["node"],"env":["PIXMIND_API_KEY"]},"primaryEnv":"PIXMIND_API_KEY"}}
 ---
 

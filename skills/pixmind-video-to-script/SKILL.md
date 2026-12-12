@@ -1,6 +1,6 @@
 ---
 name: pixmind-video-to-script
-description: "视频转脚本。将画面、对白和声音整理为带时间码的拍摄脚本。 Write a timed shooting script with visuals, dialogue and sound cues."
+description: "Convert a video into a timecoded shooting script with action, dialogue, voice-over and sound cues."
 metadata: {"openclaw":{"requires":{"bins":["node"],"env":["PIXMIND_API_KEY"]},"primaryEnv":"PIXMIND_API_KEY"}}
 ---
 

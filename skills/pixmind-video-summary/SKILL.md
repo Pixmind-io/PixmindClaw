@@ -1,6 +1,6 @@
 ---
 name: pixmind-video-summary
-description: "视频总结。从字幕或语音整理带时间定位的要点和结论。 Summarize a local video from timed captions or speech."
+description: "Summarize a local video with timestamped takeaways, chapters and action items from captions or speech."
 metadata: {"openclaw":{"requires":{"bins":["python","ffmpeg"]}}}
 ---
 

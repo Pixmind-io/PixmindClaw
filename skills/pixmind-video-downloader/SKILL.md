@@ -1,6 +1,6 @@
 ---
 name: pixmind-video-downloader
-description: "视频下载器。从授权链接下载单条视频，保留音轨。 Save one authorized video with its audio from a direct or supported page URL."
+description: "Download a single authorized video with audio from a direct link or a supported video page using yt-dlp."
 metadata: {"openclaw":{"requires":{"bins":["yt-dlp","ffmpeg","ffprobe"]}}}
 ---
 

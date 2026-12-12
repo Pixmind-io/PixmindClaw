@@ -1,6 +1,6 @@
 ---
 name: pixmind-video-upscaler
-description: "视频超分。放大分辨率，支持 Real-ESRGAN 逐帧超分。 Upscale video with Real-ESRGAN or conventional resampling."
+description: "Upscale videos with Real-ESRGAN for 4x detail enhancement or use fast 2x and 4x Lanczos resizing."
 metadata: {"openclaw":{"requires":{"bins":["python","ffmpeg","ffprobe"]}}}
 ---
 

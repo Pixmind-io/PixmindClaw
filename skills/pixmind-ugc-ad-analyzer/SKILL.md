@@ -1,6 +1,6 @@
 ---
 name: pixmind-ugc-ad-analyzer
-description: "UGC 广告分析器。拆解开场、体验演示、可信度和行动号召。 Audit the hook, product demonstration, credibility and call to action."
+description: "Analyze a UGC ad's hook, product demo, evidence and call to action. Suggest alternative openings and a focused A/B test."
 metadata: {"openclaw":{"requires":{"bins":["node"],"env":["PIXMIND_API_KEY"]},"primaryEnv":"PIXMIND_API_KEY"}}
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: pixmind-tiktok-transcript
-description: "TikTok 字幕提取。从 TikTok 分享链接获取可用字幕和时间码。 Retrieve captions and timestamps from a TikTok share link."
+description: "Extract TikTok captions from a share link and save a timed subtitle file or plain-text transcript."
 metadata: {"openclaw":{"requires":{"bins":["python","ffmpeg","yt-dlp"]}}}
 ---
 

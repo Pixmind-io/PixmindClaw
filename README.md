@@ -1,15 +1,42 @@
 # Pixmind Claw Skills
 
-OpenClaw skills for AI image and video generation via [Pixmind](https://www.pixmind.io/) API.
+30 skills for generating images and video, editing clips, analyzing ads, transcribing media and preparing WeChat articles. Browse the [skill directory](skills/) or [skills.sh](https://skills.sh/Pixmind-io/PixmindClaw).
 
-## Prerequisites
+## Install the collection
+
+For a project, choose skills interactively or install the entire collection.
+
+```bash
+npx skills add Pixmind-io/PixmindClaw
+npx skills add Pixmind-io/PixmindClaw --skill '*'
+```
+
+For Claude Code, add the Pixmind marketplace and install its plugin.
+
+```bash
+claude plugin marketplace add Pixmind-io/PixmindClaw
+claude plugin install pixmind@pixmind-io
+```
+
+For Codex, use the same marketplace and plugin name.
+
+```bash
+codex plugin marketplace add Pixmind-io/PixmindClaw
+codex plugin add pixmind@pixmind-io
+```
+
+## Runtime requirements
+
+See each skill's `SKILL.md` for dependencies and data handling. Local operations may require Python, FFmpeg or other binaries. Cloud workflows send the selected inputs to Pixmind and can consume account credits. Configure a key only for skills that require one.
+
+### Pixmind API key
 
 1. Register at [pixmind.io](https://www.pixmind.io/)
 2. Open the [API Platform key dashboard](https://www.pixmind.io/api-platform/dashboard/keys) and click **+ Create API Key**
 
 ![Create API Key](api-keys.png)
 
-## Install
+## Individual OpenClaw installs
 
 ```bash
 clawhub install pixmind-image

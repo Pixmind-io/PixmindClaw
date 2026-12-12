@@ -1,0 +1,16 @@
+{
+  "name": "pixmind-io",
+  "owner": {
+    "name": "Pixmind"
+  },
+  "plugins": [
+    {
+      "name": "pixmind",
+      "source": "./",
+      "description": "Generate images and videos, edit clips, analyze ads, extract captions and prepare WeChat articles with Pixmind."
+    }
+  ],
+  "metadata": {
+    "description": "Generate images and videos, edit clips, analyze ads, extract captions and prepare WeChat articles with Pixmind."
+  }
+}

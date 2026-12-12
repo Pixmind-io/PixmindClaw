@@ -1,0 +1,19 @@
+{
+  "name": "pixmind",
+  "version": "1.0.0",
+  "description": "Generate images and videos, edit clips, analyze ads, extract captions and prepare WeChat articles with Pixmind.",
+  "author": {
+    "name": "Pixmind",
+    "url": "https://www.pixmind.io/"
+  },
+  "homepage": "https://www.pixmind.io/",
+  "repository": "https://github.com/Pixmind-io/PixmindClaw",
+  "license": "MIT",
+  "keywords": [
+    "image-generation",
+    "video-editing",
+    "storyboards",
+    "subtitles",
+    "wechat"
+  ]
+}

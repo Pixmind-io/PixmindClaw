@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pixmind",
+  "version": "1.0.0",
+  "description": "Generate images and videos, edit clips, analyze ads, extract captions and prepare WeChat articles with Pixmind.",
+  "author": {
+    "name": "Pixmind",
+    "url": "https://www.pixmind.io/"
+  },
+  "homepage": "https://www.pixmind.io/",
+  "repository": "https://github.com/Pixmind-io/PixmindClaw",
+  "license": "MIT",
+  "keywords": [
+    "image-generation",
+    "video-editing",
+    "storyboards",
+    "subtitles",
+    "wechat"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Pixmind",
+        "shortDescription": "Create images, edit video and extract captions",
+        "longDescription": "Use 30 skills to generate images and videos, trim clips, build shot lists, analyze ads, export subtitles and draft illustrated WeChat articles. Cloud tools require a Pixmind API key. Local tools may need FFmpeg or Python.",
+        "developerName": "Pixmind",
+        "category": "Creative",
+        "websiteURL": "https://www.pixmind.io/",
+        "privacyPolicyURL": "https://www.pixmind.io/privacy-policy",
+        "termsOfServiceURL": "https://www.pixmind.io/terms-of-service",
+        "defaultPrompt": [
+          "Turn this video into a storyboard with timestamps.",
+          "Make a looping GIF from the first three seconds of this clip.",
+          "Create a product image from my reference photo."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
